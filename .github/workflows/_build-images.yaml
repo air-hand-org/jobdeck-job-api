@@ -22,7 +22,7 @@ on:
 concurrency:
   # CI build-only runs are disposable and share a group per ref. Publishing is
   # keyed by immutable release tag and must never be cancelled mid-push.
-  group: build-images-${{ inputs.push && inputs.image_tag || github.ref }}
+  group: build-images-${{ inputs.push && inputs.image-tag || github.ref }}
   cancel-in-progress: ${{ inputs.push == false }}
 
 permissions: {}
@@ -78,7 +78,7 @@ jobs:
             ghcr: "jobdeck-job-api-migrator"
     env:
       ARTIFACT_REGISTRY_HOST: asia-northeast1-docker.pkg.dev
-      IMAGE_TAG: ${{ inputs.image_tag }}
+      IMAGE_TAG: ${{ inputs.image-tag }}
     steps:
       - name: setup IMAGE envs
         run: |
