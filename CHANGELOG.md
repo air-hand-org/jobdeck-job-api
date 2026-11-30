@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.4](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.3...v1.2.4) (2026-11-30)
+
+
+### Bug Fixes
+
+* **ci:** split image ([#125](https://github.com/air-hand-org/jobdeck-job-api/issues/125)) ([8f45755](https://github.com/air-hand-org/jobdeck-job-api/commit/8f4575544eb1b0bc71fd36615281ca758591bba9))
+
 ## [1.2.3](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.2...v1.2.3) (2026-11-29)
 
 
