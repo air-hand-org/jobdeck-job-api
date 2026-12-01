@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.5](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.4...v1.2.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* include migrator images in release promotion ([9287857](https://github.com/air-hand-org/jobdeck-job-api/commit/92878574aef470e43446f311a9647084fc18d9bb))
+* **release:** notify Jobdeck of the migrator image ([#129](https://github.com/air-hand-org/jobdeck-job-api/issues/129)) ([9287857](https://github.com/air-hand-org/jobdeck-job-api/commit/92878574aef470e43446f311a9647084fc18d9bb))
+
 ## [1.2.4](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.3...v1.2.4) (2026-11-30)
 
 
