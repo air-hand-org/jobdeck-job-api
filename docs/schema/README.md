@@ -35,19 +35,19 @@
 ```mermaid
 erDiagram
 
-"job.actor_role_assignment" }o--|| "job.actor_role" : "FOREIGN KEY (role) REFERENCES job.actor_role(role) ON UPDATE CASCADE"
 "job.actor_role_assignment" |o--|| "job.actor_projection" : "FOREIGN KEY (actor_id) REFERENCES job.actor_projection(actor_id)"
-"job.execution" }o--|| "job.job" : "FOREIGN KEY (job_id) REFERENCES job.job(job_id) ON DELETE CASCADE"
+"job.actor_role_assignment" }o--|| "job.actor_role" : "FOREIGN KEY (role) REFERENCES job.actor_role(role) ON UPDATE CASCADE"
 "job.execution" }o--|| "job.execution_event_status" : "FOREIGN KEY (status) REFERENCES job.execution_event_status(status) ON UPDATE CASCADE"
 "job.execution" }o--|| "job.execution_trigger" : "FOREIGN KEY (trigger_type) REFERENCES job.execution_trigger(trigger_type) ON UPDATE CASCADE"
+"job.execution" }o--|| "job.job" : "FOREIGN KEY (job_id) REFERENCES job.job(job_id) ON DELETE CASCADE"
 "job.execution" }o--|| "job.job_revision" : "FOREIGN KEY (job_id, job_revision_id) REFERENCES job.job_revision(job_id, revision_id)"
-"job.execution_event" }o--|| "job.execution_event_status" : "FOREIGN KEY (status) REFERENCES job.execution_event_status(status) ON UPDATE CASCADE"
 "job.execution_event" }o--|| "job.execution" : "FOREIGN KEY (execution_id) REFERENCES job.execution(execution_id) ON DELETE CASCADE"
+"job.execution_event" }o--|| "job.execution_event_status" : "FOREIGN KEY (status) REFERENCES job.execution_event_status(status) ON UPDATE CASCADE"
 "job.job_current_revision" |o--|| "job.job" : "FOREIGN KEY (job_id) REFERENCES job.job(job_id) ON DELETE CASCADE"
 "job.job_current_revision" }o--|| "job.job_revision" : "FOREIGN KEY (job_id, revision_id) REFERENCES job.job_revision(job_id, revision_id)"
-"job.job_revision" }o--|| "job.job_type" : "FOREIGN KEY (type) REFERENCES job.job_type(type) ON UPDATE CASCADE"
-"job.job_revision" }o--|| "job.job_retry_backoff_type" : "FOREIGN KEY (retry_backoff_type) REFERENCES job.job_retry_backoff_type(type) ON UPDATE CASCADE"
 "job.job_revision" }o--|| "job.job" : "FOREIGN KEY (job_id) REFERENCES job.job(job_id) ON DELETE CASCADE"
+"job.job_revision" }o--|| "job.job_retry_backoff_type" : "FOREIGN KEY (retry_backoff_type) REFERENCES job.job_retry_backoff_type(type) ON UPDATE CASCADE"
+"job.job_revision" }o--|| "job.job_type" : "FOREIGN KEY (type) REFERENCES job.job_type(type) ON UPDATE CASCADE"
 "job.outbox_execution_requested" }o--|| "job.outbox_execution_status" : "FOREIGN KEY (status) REFERENCES job.outbox_execution_status(status)"
 
 "job.actor" {

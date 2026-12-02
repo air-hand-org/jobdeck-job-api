@@ -1860,19 +1860,6 @@
     {
       "table": "job.actor_role_assignment",
       "columns": [
-        "role"
-      ],
-      "cardinality": "zero_or_more",
-      "parent_table": "job.actor_role",
-      "parent_columns": [
-        "role"
-      ],
-      "parent_cardinality": "exactly_one",
-      "def": "FOREIGN KEY (role) REFERENCES job.actor_role(role) ON UPDATE CASCADE"
-    },
-    {
-      "table": "job.actor_role_assignment",
-      "columns": [
         "actor_id"
       ],
       "cardinality": "zero_or_one",
@@ -1884,17 +1871,17 @@
       "def": "FOREIGN KEY (actor_id) REFERENCES job.actor_projection(actor_id)"
     },
     {
-      "table": "job.execution",
+      "table": "job.actor_role_assignment",
       "columns": [
-        "job_id"
+        "role"
       ],
       "cardinality": "zero_or_more",
-      "parent_table": "job.job",
+      "parent_table": "job.actor_role",
       "parent_columns": [
-        "job_id"
+        "role"
       ],
       "parent_cardinality": "exactly_one",
-      "def": "FOREIGN KEY (job_id) REFERENCES job.job(job_id) ON DELETE CASCADE"
+      "def": "FOREIGN KEY (role) REFERENCES job.actor_role(role) ON UPDATE CASCADE"
     },
     {
       "table": "job.execution",
@@ -1925,6 +1912,19 @@
     {
       "table": "job.execution",
       "columns": [
+        "job_id"
+      ],
+      "cardinality": "zero_or_more",
+      "parent_table": "job.job",
+      "parent_columns": [
+        "job_id"
+      ],
+      "parent_cardinality": "exactly_one",
+      "def": "FOREIGN KEY (job_id) REFERENCES job.job(job_id) ON DELETE CASCADE"
+    },
+    {
+      "table": "job.execution",
+      "columns": [
         "job_id",
         "job_revision_id"
       ],
@@ -1940,19 +1940,6 @@
     {
       "table": "job.execution_event",
       "columns": [
-        "status"
-      ],
-      "cardinality": "zero_or_more",
-      "parent_table": "job.execution_event_status",
-      "parent_columns": [
-        "status"
-      ],
-      "parent_cardinality": "exactly_one",
-      "def": "FOREIGN KEY (status) REFERENCES job.execution_event_status(status) ON UPDATE CASCADE"
-    },
-    {
-      "table": "job.execution_event",
-      "columns": [
         "execution_id"
       ],
       "cardinality": "zero_or_more",
@@ -1962,6 +1949,19 @@
       ],
       "parent_cardinality": "exactly_one",
       "def": "FOREIGN KEY (execution_id) REFERENCES job.execution(execution_id) ON DELETE CASCADE"
+    },
+    {
+      "table": "job.execution_event",
+      "columns": [
+        "status"
+      ],
+      "cardinality": "zero_or_more",
+      "parent_table": "job.execution_event_status",
+      "parent_columns": [
+        "status"
+      ],
+      "parent_cardinality": "exactly_one",
+      "def": "FOREIGN KEY (status) REFERENCES job.execution_event_status(status) ON UPDATE CASCADE"
     },
     {
       "table": "job.job_current_revision",
@@ -1994,15 +1994,15 @@
     {
       "table": "job.job_revision",
       "columns": [
-        "type"
+        "job_id"
       ],
       "cardinality": "zero_or_more",
-      "parent_table": "job.job_type",
+      "parent_table": "job.job",
       "parent_columns": [
-        "type"
+        "job_id"
       ],
       "parent_cardinality": "exactly_one",
-      "def": "FOREIGN KEY (type) REFERENCES job.job_type(type) ON UPDATE CASCADE"
+      "def": "FOREIGN KEY (job_id) REFERENCES job.job(job_id) ON DELETE CASCADE"
     },
     {
       "table": "job.job_revision",
@@ -2020,15 +2020,15 @@
     {
       "table": "job.job_revision",
       "columns": [
-        "job_id"
+        "type"
       ],
       "cardinality": "zero_or_more",
-      "parent_table": "job.job",
+      "parent_table": "job.job_type",
       "parent_columns": [
-        "job_id"
+        "type"
       ],
       "parent_cardinality": "exactly_one",
-      "def": "FOREIGN KEY (job_id) REFERENCES job.job(job_id) ON DELETE CASCADE"
+      "def": "FOREIGN KEY (type) REFERENCES job.job_type(type) ON UPDATE CASCADE"
     },
     {
       "table": "job.outbox_execution_requested",
