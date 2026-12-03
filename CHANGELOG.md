@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.6](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.5...v1.2.6) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/golang-jwt/jwt/v5 to v5.4.0 ([#133](https://github.com/air-hand-org/jobdeck-job-api/issues/133)) ([e66e9bd](https://github.com/air-hand-org/jobdeck-job-api/commit/e66e9bdee7db5d7b8a76b6ebde89aceb7903a1a9))
+
 ## [1.2.5](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.4...v1.2.5) (2026-12-01)
 
 
