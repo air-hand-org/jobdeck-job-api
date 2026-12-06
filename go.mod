@@ -11,7 +11,7 @@ require (
 	github.com/air-hand-org/api-contracts/packages/jobdeck/auth v1.6.2
 	github.com/air-hand-org/api-contracts/packages/jobdeck/job v1.3.2
 	github.com/cockroachdb/errors v1.14.0
-	github.com/exaring/otelpgx v0.13.0
+	github.com/exaring/otelpgx v0.14.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/uuid v1.6.0
 	github.com/grpc-ecosystem/go-grpc-middleware/v2 v2.3.4
