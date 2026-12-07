@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.7](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.6...v1.2.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/exaring/otelpgx to v0.14.0 ([#136](https://github.com/air-hand-org/jobdeck-job-api/issues/136)) ([edf6ce3](https://github.com/air-hand-org/jobdeck-job-api/commit/edf6ce3929dbc74943d628a624593719c3e15396))
+* **deps:** update opentelemetry-go monorepo to v1.48.0 ([#138](https://github.com/air-hand-org/jobdeck-job-api/issues/138)) ([2fc4433](https://github.com/air-hand-org/jobdeck-job-api/commit/2fc4433d5ebbbc52d7357117dd96cad4c8de0529))
+
 ## [1.2.6](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.5...v1.2.6) (2026-12-03)
 
 
