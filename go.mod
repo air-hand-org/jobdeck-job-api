@@ -9,7 +9,7 @@ require (
 	buf.build/go/protovalidate v1.4.1
 	cloud.google.com/go/pubsub/v2 v2.9.0
 	github.com/air-hand-org/api-contracts/packages/jobdeck/auth v1.6.2
-	github.com/air-hand-org/api-contracts/packages/jobdeck/job v1.3.2
+	github.com/air-hand-org/api-contracts/packages/jobdeck/job v1.3.3
 	github.com/cockroachdb/errors v1.14.0
 	github.com/exaring/otelpgx v0.14.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
@@ -32,7 +32,7 @@ require (
 )
 
 require (
-	buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.12-20260825204119-511051f7f437.2 // indirect
+	buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.12-20261204210525-474a40234d2e.2 // indirect
 	cel.dev/cel-go v0.33.2 // indirect
 	cel.dev/expr v0.25.3 // indirect
 	cloud.google.com/go v0.123.0 // indirect
