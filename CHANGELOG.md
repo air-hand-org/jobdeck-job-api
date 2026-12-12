@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.2.8](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.7...v1.2.8) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency go to v1.27.5 ([#144](https://github.com/air-hand-org/jobdeck-job-api/issues/144)) ([c3ab3a4](https://github.com/air-hand-org/jobdeck-job-api/commit/c3ab3a4a85c8fa1a2d48806ad30cf16dad9cc1ce))
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/auth to v1.6.3 ([#141](https://github.com/air-hand-org/jobdeck-job-api/issues/141)) ([bbddeb3](https://github.com/air-hand-org/jobdeck-job-api/commit/bbddeb3da43767407922f310c488d988f103df3e))
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/job to v1.3.3 ([#139](https://github.com/air-hand-org/jobdeck-job-api/issues/139)) ([327b742](https://github.com/air-hand-org/jobdeck-job-api/commit/327b7424991c2d4126341880b69678d6e780214b))
+* **deps:** update module go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc to v0.73.0 ([#142](https://github.com/air-hand-org/jobdeck-job-api/issues/142)) ([ebc509e](https://github.com/air-hand-org/jobdeck-job-api/commit/ebc509ef9d24899076a764f6b7736d4b00ee88f3))
+
 ## [1.2.7](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.6...v1.2.7) (2026-12-07)
 
 
