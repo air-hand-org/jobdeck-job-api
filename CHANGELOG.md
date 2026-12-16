@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.2.8](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.7...v1.2.8) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency go to v1.27.5 ([#144](https://github.com/air-hand-org/jobdeck-job-api/issues/144)) ([c3ab3a4](https://github.com/air-hand-org/jobdeck-job-api/commit/c3ab3a4a85c8fa1a2d48806ad30cf16dad9cc1ce))
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/auth to v1.6.3 ([#141](https://github.com/air-hand-org/jobdeck-job-api/issues/141)) ([bbddeb3](https://github.com/air-hand-org/jobdeck-job-api/commit/bbddeb3da43767407922f310c488d988f103df3e))
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/auth to v1.6.4 ([#152](https://github.com/air-hand-org/jobdeck-job-api/issues/152)) ([2f75b87](https://github.com/air-hand-org/jobdeck-job-api/commit/2f75b871601e143f5e07f3e5f25ab464d1970542))
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/job to v1.3.3 ([#139](https://github.com/air-hand-org/jobdeck-job-api/issues/139)) ([327b742](https://github.com/air-hand-org/jobdeck-job-api/commit/327b7424991c2d4126341880b69678d6e780214b))
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/job to v1.3.4 ([#158](https://github.com/air-hand-org/jobdeck-job-api/issues/158)) ([9c1327a](https://github.com/air-hand-org/jobdeck-job-api/commit/9c1327a01190f330dcd56d05fb93ff8930a04a2c))
+* **deps:** update module go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc to v0.73.0 ([#142](https://github.com/air-hand-org/jobdeck-job-api/issues/142)) ([ebc509e](https://github.com/air-hand-org/jobdeck-job-api/commit/ebc509ef9d24899076a764f6b7736d4b00ee88f3))
+* **deps:** update module golang.org/x/tools to v0.54.0 ([#150](https://github.com/air-hand-org/jobdeck-job-api/issues/150)) ([83093e8](https://github.com/air-hand-org/jobdeck-job-api/commit/83093e85af2ad6510bc24ea18e3252c4e03cf448))
+* **deps:** update module google.golang.org/grpc to v1.85.1 ([#148](https://github.com/air-hand-org/jobdeck-job-api/issues/148)) ([32f4995](https://github.com/air-hand-org/jobdeck-job-api/commit/32f49956f577cbff9e7946e0e92a00b05127d76c))
+* **deps:** update module google.golang.org/grpc to v1.86.0 ([#154](https://github.com/air-hand-org/jobdeck-job-api/issues/154)) ([6c46cf6](https://github.com/air-hand-org/jobdeck-job-api/commit/6c46cf6fadff95b6c4d138a7de7f4e033f27cb35))
+
 ## [1.2.7](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.6...v1.2.7) (2026-12-07)
 
 
