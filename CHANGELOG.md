@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.9](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.8...v1.2.9) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update module cloud.google.com/go/pubsub/v2 to v2.10.0 ([#165](https://github.com/air-hand-org/jobdeck-job-api/issues/165)) ([a3a7b99](https://github.com/air-hand-org/jobdeck-job-api/commit/a3a7b9953265f943ae6c180aa167683daef3bdb4))
+
 ## [1.2.8](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.7...v1.2.8) (2026-12-16)
 
 
