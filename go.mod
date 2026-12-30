@@ -9,7 +9,7 @@ require (
 	buf.build/go/protovalidate v1.4.1
 	cloud.google.com/go/pubsub/v2 v2.10.0
 	github.com/air-hand-org/api-contracts/packages/jobdeck/auth v1.6.5
-	github.com/air-hand-org/api-contracts/packages/jobdeck/job v1.3.4
+	github.com/air-hand-org/api-contracts/packages/jobdeck/job v1.3.5
 	github.com/cockroachdb/errors v1.14.0
 	github.com/exaring/otelpgx v0.14.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
