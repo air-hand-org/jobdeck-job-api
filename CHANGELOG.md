@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.2.9](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.8...v1.2.9) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update module cloud.google.com/go/pubsub/v2 to v2.10.0 ([#165](https://github.com/air-hand-org/jobdeck-job-api/issues/165)) ([a3a7b99](https://github.com/air-hand-org/jobdeck-job-api/commit/a3a7b9953265f943ae6c180aa167683daef3bdb4))
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/auth to v1.6.5 ([#177](https://github.com/air-hand-org/jobdeck-job-api/issues/177)) ([feb8f98](https://github.com/air-hand-org/jobdeck-job-api/commit/feb8f98a6a5ecff774372d8a33a50b78b6f5494c))
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/job to v1.3.5 ([#178](https://github.com/air-hand-org/jobdeck-job-api/issues/178)) ([fc1a3de](https://github.com/air-hand-org/jobdeck-job-api/commit/fc1a3decb22bb97e873ac128a1ad4b52c51b90c2))
+* **deps:** update module github.com/jackc/pgx/v5 to v5.14.0 ([#174](https://github.com/air-hand-org/jobdeck-job-api/issues/174)) ([670002c](https://github.com/air-hand-org/jobdeck-job-api/commit/670002cab0ebd58c22e186c745dbdeb061a46b0d))
+* **deps:** update module github.com/jackc/pgx/v5 to v5.14.1 ([#176](https://github.com/air-hand-org/jobdeck-job-api/issues/176)) ([e3a350d](https://github.com/air-hand-org/jobdeck-job-api/commit/e3a350dfabaca6cca52da2375b3081d73873ef5d))
+
 ## [1.2.8](https://github.com/air-hand-org/jobdeck-job-api/compare/v1.2.7...v1.2.8) (2026-12-16)
 
 
